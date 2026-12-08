@@ -5,7 +5,26 @@ const WISHLIST_STORAGE_KEY = 'rahiFashionZoneWishlist';
 
 // Product details are kept in one catalog and reused by every shop view.
 const products = [
-    //T-shirt zone
+    //Sw shirt zone
+	{ id: 'T-shirt-1', name: 'Half Zipper Cable Knit Sweatshirt–Premium Winter Wear', category: 'Sweatshirts', audience: 'Men', price: 799, oldPrice: 1000, rating: 4.9, reviews: 12, image: 'sw/sw1.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Discover our stylish Sweatshirt Collection, designed to keep you comfortable and effortlessly fashionable. Perfect for everyday wear, casual outings, and chilly days. Find your favorite style and upgrade your wardrobe!` },
+
+	{ id: 'T-shirt-1', name: 'Half Zipper Cable Knit Sweatshirt–Premium Winter Wear', category: 'Sweatshirts', audience: 'Men', price: 799, oldPrice: 1000, rating: 4.9, reviews: 12, image: 'sw/sw2.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Discover our stylish Sweatshirt Collection, designed to keep you comfortable and effortlessly fashionable. Perfect for everyday wear, casual outings, and chilly days. Find your favorite style and upgrade your wardrobe!` },
+
+	{ id: 'T-shirt-1', name: 'Half Zipper Cable Knit Sweatshirt–Premium Winter Wear', category: 'Sweatshirts', audience: 'Men', price: 799, oldPrice: 1000, rating: 4.9, reviews: 12, image: 'sw/sw3.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Discover our stylish Sweatshirt Collection, designed to keep you comfortable and effortlessly fashionable. Perfect for everyday wear, casual outings, and chilly days. Find your favorite style and upgrade your wardrobe!` },
+
+	{ id: 'T-shirt-1', name: 'Half Zipper Cable Knit Sweatshirt–Premium Winter Wear', category: 'Sweatshirts', audience: 'Men', price: 799, oldPrice: 1000, rating: 4.9, reviews: 12, image: 'sw/sw4.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Discover our stylish Sweatshirt Collection, designed to keep you comfortable and effortlessly fashionable. Perfect for everyday wear, casual outings, and chilly days. Find your favorite style and upgrade your wardrobe!` },
+
+	{ id: 'T-shirt-1', name: 'Half Zipper Cable Knit Sweatshirt–Premium Winter Wear', category: 'Sweatshirts', audience: 'Men', price: 799, oldPrice: 1000, rating: 4.9, reviews: 12, image: 'sw/sw5.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Discover our stylish Sweatshirt Collection, designed to keep you comfortable and effortlessly fashionable. Perfect for everyday wear, casual outings, and chilly days. Find your favorite style and upgrade your wardrobe!` },
+
+	{ id: 'T-shirt-1', name: 'Half Zipper Cable Knit Sweatshirt–Premium Winter Wear', category: 'Sweatshirts', audience: 'Men', price: 799, oldPrice: 1000, rating: 4.9, reviews: 12, image: 'sw/sw6.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Discover our stylish Sweatshirt Collection, designed to keep you comfortable and effortlessly fashionable. Perfect for everyday wear, casual outings, and chilly days. Find your favorite style and upgrade your wardrobe!` },
+	
+	
+	
+	
+	
+	
+	
+	//T-shirt zone
 
 	{ id: 'T-shirt-1', name: 'Stylish New Polo Shirt', category: 'T-Shirts', audience: 'Men', price: 350, oldPrice: 500, rating: 4.9, reviews: 12, image: 'T-shirt/t1.jpeg', isNew: true, created: 12, colors: [{ name: 'Cloud', hex: '#e6e3dd' }, { name: 'Black', hex: '#242424' }, { name: 'Sage', hex: '#89917d' }], description: `Stylish New Polo Shirt
 
@@ -217,7 +236,7 @@ const products = [
 const categories = [
 	{ title: "Men's Fashion", filter: 'Men', image:'men/men1.jpg', position: 'center 30%' },
 
-	{ title: "Women's Fashion", filter: 'Women', image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=650&q=80', position: 'center 35%' },
+	{ title: "Sweatshirts", filter: 'Men', image: 'sw/front.jpeg', position: 'center 35%' },
 
 	{ title: 'T-Shirts', filter: 'T-Shirts', image: 'T-shirt/t3.jpeg' },
 
@@ -232,7 +251,7 @@ const categories = [
 	{ title: 'Accessories', filter: 'Accessories', image: 'men/accessoris.jpg' }
 ];
 
-const filterOptions = ['All', 'Men', 'Women', 'T-Shirts', 'Shirts', 'Pants', 'Punjabi', 'Hoodies', 'Accessories'];
+const filterOptions = ['All', 'Men', 'Sweatshirts', 'T-Shirts', 'Shirts', 'Pants', 'Punjabi', 'Hoodies', 'Accessories'];
 const productGrid = document.querySelector('#productGrid');
 const filterRow = document.querySelector('#filterRow');
 const searchInput = document.querySelector('#searchInput');
